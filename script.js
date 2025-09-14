@@ -1160,7 +1160,7 @@ let tracks = [
 
 
 
-const CACHE_NAME = 'audio-cache-v190';
+const CACHE_NAME = 'audio-cache-v180';
 
 
 async function cacheAudioFile(url) {
@@ -1250,13 +1250,13 @@ async function DmanuallyRecacheAll() {
             }
         }
 
-       await cacheAudioFile(window.location.origin + '/bababab/');
-        await cacheAudioFile(window.location.origin + '/bababab/script.js'); 
-        await cacheAudioFile(window.location.origin + '/bababab/izbran.html'); 
-       await cacheAudioFile(window.location.origin + '/bababab/cash.html'); 
-       await cacheAudioFile(window.location.origin + '/bababab/albom.html'); 
-       await cacheAudioFile(window.location.origin + '/bababab/index.html');
-       await cacheAudioFile(window.location.origin + '/bababab/trek.html'); 
+       await cacheAudioFile(window.location.origin + '/-shjefd/');
+        await cacheAudioFile(window.location.origin + '/-shjefd/script.js'); 
+        await cacheAudioFile(window.location.origin + '/-shjefd/izbran.html'); 
+       await cacheAudioFile(window.location.origin + '/-shjefd/cash.html'); 
+       await cacheAudioFile(window.location.origin + '/-shjefd/albom.html'); 
+       await cacheAudioFile(window.location.origin + '/-shjefd/index.html');
+       await cacheAudioFile(window.location.origin + '/-shjefd/trek.html'); 
 
         console.log('Ручное кэширование завершено.');
     } catch (error) {
@@ -1311,13 +1311,13 @@ async function manuallyRecacheAll() {
             }
         }
 
-       await cacheAudioFile(window.location.origin + '/bababab/');
-        await cacheAudioFile(window.location.origin + '/bababab/script.js'); 
-        await cacheAudioFile(window.location.origin + '/bababab/izbran.html'); 
-       await cacheAudioFile(window.location.origin + '/bababab/cash.html'); 
-       await cacheAudioFile(window.location.origin + '/bababab/albom.html'); 
-       await cacheAudioFile(window.location.origin + '/bababab/index.html');
-       await cacheAudioFile(window.location.origin + '/bababab/trek.html'); 
+       await cacheAudioFile(window.location.origin + '/-shjefd/');
+        await cacheAudioFile(window.location.origin + '/-shjefd/script.js'); 
+        await cacheAudioFile(window.location.origin + '/-shjefd/izbran.html'); 
+       await cacheAudioFile(window.location.origin + '/-shjefd/cash.html'); 
+       await cacheAudioFile(window.location.origin + '/-shjefd/albom.html'); 
+       await cacheAudioFile(window.location.origin + '/-shjefd/index.html');
+       await cacheAudioFile(window.location.origin + '/-shjefd/trek.html'); 
 
         console.log('Ручное кэширование завершено.');
     } catch (error) {
